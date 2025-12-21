@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Projects\\MemoryGame\\MemoryGame.csproj",
+      "projectUniqueName": "D:\\Projects\\MemoryGame_cs\\MemoryGame.csproj",
       "projectName": "MemoryGame",
-      "projectPath": "D:\\Projects\\MemoryGame\\MemoryGame.csproj",
+      "projectPath": "D:\\Projects\\MemoryGame_cs\\MemoryGame.csproj",
       "packagesPath": "C:\\Users\\Alexey\\.nuget\\packages\\",
-      "outputPath": "D:\\Projects\\MemoryGame\\obj\\",
+      "outputPath": "D:\\Projects\\MemoryGame_cs\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Alexey\\AppData\\Roaming\\NuGet\\NuGet.Config"
